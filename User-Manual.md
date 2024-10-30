@@ -10,7 +10,12 @@ The configurator should be self explanatory: but you start by selecting the peri
 ### Working with the formation
 Now you are presented with a few more options:
 ![image](https://github.com/user-attachments/assets/b7c15702-eda9-4090-9072-f15cf77479e9)
-
-
+You can also add force wide cards:
+![image](https://github.com/user-attachments/assets/c13b8041-785c-42f7-b236-0ef42cbb8cf8)
+Support Platoons:
+![image](https://github.com/user-attachments/assets/835d04f5-5547-4844-992f-1e1dd2a7b7b0)
+And Formation support and allied support
+![image](https://github.com/user-attachments/assets/1a58d0e0-42ab-49bc-9e73-18c15b2511b4)
+Note, you are only able to have one allied platoon, and the tool will hinder you from selecting multiple
 
 ![image](https://github.com/user-attachments/assets/5873a221-9a87-491b-b2dc-6864b6feafdf)
