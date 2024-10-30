@@ -19,7 +19,8 @@ And Formation support and allied support
 Note, you are only able to have one allied platoon, and the tool will hinder you from selecting multiple.
 
 ### When formation is selected
-![image](https://github.com/user-attachments/assets/91310acd-e9b2-429d-8210-e36dce32bc47)
+The compulsory platoons are selected for you automaticly, the configuration also:
+![image](https://github.com/user-attachments/assets/7e3d6000-8d22-4284-a455-7a712d1970c9)
 
 
 ![image](https://github.com/user-attachments/assets/5873a221-9a87-491b-b2dc-6864b6feafdf)
