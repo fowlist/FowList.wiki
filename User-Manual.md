@@ -28,3 +28,5 @@ and the menu button will give you options to save lists if you are registered:
 here you can also view the list you have created in either picture mode or text mode.
 Picture mode allows you to move the boxes around and it has a reserves calculator:
 ![image](https://github.com/user-attachments/assets/5873a221-9a87-491b-b2dc-6864b6feafdf)
+![image](https://github.com/user-attachments/assets/bf8df943-3807-4963-801c-0217daa55bad)
+
