@@ -21,6 +21,10 @@ Note, you are only able to have one allied platoon, and the tool will hinder you
 ### When formation is selected
 The compulsory platoons are selected for you automaticly, the configuration also:
 ![image](https://github.com/user-attachments/assets/7e3d6000-8d22-4284-a455-7a712d1970c9)
-
-
+Dynamic points can be toggled:
+![image](https://github.com/user-attachments/assets/1f5d0e27-2c20-4642-b8f0-bfd75a8d3247)
+and the menu button will give you options to save lists if you are registered:
+![image](https://github.com/user-attachments/assets/f02a949b-40f3-4f2f-8458-0aba216360df)
+here you can also view the list you have created in either picture mode or text mode.
+Picture mode allows you to move the boxes around and it has a reserves calculator:
 ![image](https://github.com/user-attachments/assets/5873a221-9a87-491b-b2dc-6864b6feafdf)
