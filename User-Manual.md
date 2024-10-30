@@ -16,6 +16,10 @@ Support Platoons:
 ![image](https://github.com/user-attachments/assets/835d04f5-5547-4844-992f-1e1dd2a7b7b0)
 And Formation support and allied support
 ![image](https://github.com/user-attachments/assets/1a58d0e0-42ab-49bc-9e73-18c15b2511b4)
-Note, you are only able to have one allied platoon, and the tool will hinder you from selecting multiple
+Note, you are only able to have one allied platoon, and the tool will hinder you from selecting multiple.
+
+### When formation is selected
+![image](https://github.com/user-attachments/assets/91310acd-e9b2-429d-8210-e36dce32bc47)
+
 
 ![image](https://github.com/user-attachments/assets/5873a221-9a87-491b-b2dc-6864b6feafdf)
