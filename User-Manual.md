@@ -25,7 +25,8 @@ Dynamic points can be toggled:
 ![image](https://github.com/user-attachments/assets/1f5d0e27-2c20-4642-b8f0-bfd75a8d3247)
 and the menu button will give you options to save lists if you are registered:
 ![image](https://github.com/user-attachments/assets/f02a949b-40f3-4f2f-8458-0aba216360df)
-here you can also view the list you have created in either picture mode or text mode.
+## View List
+From here you can also view the list you have created in either picture mode or text mode.
 Picture mode allows you to move the boxes around
 ![image](https://github.com/user-attachments/assets/306528f0-771d-4f45-bd9c-a095f6a1c133)
 and it has a reserves calculator:
